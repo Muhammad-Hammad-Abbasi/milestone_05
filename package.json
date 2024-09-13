@@ -1,0 +1,17 @@
+{
+  "name": "milestone-05",
+  "version": "1.0.0",
+  "description": "Milestone 5: Unique Path and Shareable Link",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.5.4",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2"
+  }
+}
